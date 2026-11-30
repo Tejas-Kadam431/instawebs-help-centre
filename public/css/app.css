@@ -1,0 +1,25 @@
+body { background: #f6f8fb; color: #172b43; }
+.brand { color: #172b43; font-size: 1.15rem; font-weight: 750; }
+.nav-link { color: #36485e; }
+.eyebrow { color: #47637f; font-size: .8rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
+.card { border-color: #dce3eb; border-radius: .75rem; box-shadow: 0 2px 4px #17324d05; }
+.btn-primary { background-color: #245ab5; border-color: #245ab5; }
+.btn-primary:hover { background-color: #19478f; border-color: #19478f; }
+.tutorial-title { color: #172b43; text-decoration: none; line-height: 1.45; }
+.tutorial-title:hover { text-decoration: underline; }
+.video-frame { background: #162638; overflow: hidden; }
+.video-trigger { border: 0; padding: 0; background: #162638; color: white; cursor: pointer; }
+.video-trigger img { width: 100%; height: 100%; object-fit: cover; }
+.play-label { position: absolute; bottom: 1rem; left: 1rem; padding: .5rem .8rem; border-radius: .4rem; background: #15273bee; font-weight: 600; font-size: .9rem; }
+.video-trigger:hover .play-label { background: #245ab5; }
+.video-trigger:focus-visible { outline: 4px solid #82b3ff; outline-offset: -4px; }
+iframe { border: 0; }
+.empty-state { padding: 3rem 1.5rem; text-align: center; background: #fff; border: 1px dashed #b9c8d8; border-radius: .75rem; }
+.login-panel { max-width: 440px; }
+.detail-panel { max-width: 900px; }
+.thumbnail-preview { max-width: 320px; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.table > :not(caption) > * > * { padding: 1rem; }
+.table thead th { background: #edf2f7; color: #476078; font-size: .875rem; white-space: nowrap; }
+.tutorial-cell { min-width: 220px; max-width: 360px; overflow-wrap: anywhere; }
+.skip-link { position: absolute; top: 0; padding: 1rem; background: white; z-index: 10; }
+@media (max-width: 575px) { .brand { font-size: 1rem; } .nav-link { font-size: .875rem; } h1 { overflow-wrap: anywhere; } }

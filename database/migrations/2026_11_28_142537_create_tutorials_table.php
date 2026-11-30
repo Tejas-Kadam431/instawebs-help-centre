@@ -33,7 +33,7 @@ return new class extends Migration
             $table->enum('health_status', [
                 'unknown',
                 'available',
-                'unavailable'
+                'unavailable',
             ])->default('unknown');
 
             $table->timestamp('last_checked_at')->nullable();
